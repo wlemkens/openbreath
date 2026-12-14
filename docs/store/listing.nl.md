@@ -56,7 +56,8 @@ de enige reden om eraan te komen is dat één ervan niet meer waar is.
     • Meldingen dempen voor de duur van een sessie, als je dat wilt, en daarna precies terug
       zoals het was.
     • Een aftelling nadat je op start drukt — standaard vier seconden, zo lang als je wilt — om
-      de telefoon weg te leggen en je ogen te sluiten voor de eerste ademhaling.
+      de telefoon weg te leggen en je ogen te sluiten voor de eerste ademhaling. Een klankschaal
+      opent ze, om je volume op af te stellen.
     • Resterende tijd, een stip per ademhaling en een ademteller, elk apart te verbergen voor een
       kaler scherm.
 
@@ -128,7 +129,8 @@ Eén regel, zoals in het Engels: de tweede regel past hier niet en staat in de p
     • Een zaklamp die oplicht bij het inademen en dooft bij het uitademen — de ademhaling om met
       gesloten ogen te volgen.
     • Een aftelling nadat je op start drukt — standaard vier seconden, zo lang als je wilt — om
-      de telefoon weg te leggen en je ogen te sluiten voor de eerste ademhaling.
+      de telefoon weg te leggen en je ogen te sluiten voor de eerste ademhaling. Een klankschaal
+      opent ze, om je volume op af te stellen.
     • Resterende tijd, een stip per ademhaling en een ademteller, elk apart te verbergen voor een
       kaler scherm.
 

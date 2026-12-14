@@ -59,7 +59,8 @@ both, which is the fix noted below and never applied here.
     • Optional silencing of notifications for the length of a sitting, put back exactly as it was
       afterwards.
     • A count in after you press start — four seconds by default, as long as you like — to put
-      the phone down and shut your eyes before the first breath.
+      the phone down and shut your eyes before the first breath. A bowl opens it, to set your
+      volume by.
     • Time left, a dot per breath and a breath count, each hideable for a barer screen.
 
     WHAT IT REMEMBERS
@@ -137,7 +138,8 @@ side. Anything short of that, leave it alone.
     • Optional torch that brightens as you breathe in and fades as you breathe out — the breath
       to follow with your eyes closed.
     • A count in after you press start — four seconds by default, as long as you like — to put
-      the phone down and shut your eyes before the first breath.
+      the phone down and shut your eyes before the first breath. A bowl opens it, to set your
+      volume by.
     • Time left, a dot per breath and a breath count, each hideable for a barer screen.
 
     WHAT IT REMEMBERS

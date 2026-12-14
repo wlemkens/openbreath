@@ -326,6 +326,12 @@ fun SettingsScreen(
                 }
             }
         }
+        // nothing to strike it on without a count
+        if (config.leadInMs > 0) item {
+            ToggleRow(stringResource(Res.string.settings_start_bowl), config.startSound) {
+                onChange(config.copy(startSound = it))
+            }
+        }
         item {
             ToggleRow(stringResource(Res.string.settings_end_bowl), config.endSound) {
                 onChange(config.copy(endSound = it))

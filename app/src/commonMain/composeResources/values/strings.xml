@@ -77,6 +77,7 @@
     <string name="settings_vibrate">Vibrate at each phase change</string>
     <string name="settings_flashlight">Flashlight follows the breath</string>
     <string name="settings_end_bowl">Bowl at the end of the session</string>
+    <string name="settings_start_bowl">Bowl at the start of the session</string>
     <string name="settings_silence">Silence notifications</string>
     <string name="settings_needs_dnd">Needs Do Not Disturb access</string>
     <string name="settings_section_cue">Breath cue</string>
@@ -205,7 +206,7 @@
     <string name="welcome_body">A breathing meditation every day is what we would recommend. We can set that up as a goal, and a reminder for the evenings it has not happened yet. Neither is needed, and both can be changed or dropped later.</string>
     <string name="welcome_body_goal_only">A breathing meditation every day is what we would recommend. We can set that up as a goal. It is not needed, and it can be changed or dropped later.</string>
     <string name="welcome_goal">A goal of one sitting a day</string>
-    <string name="welcome_reminder">A reminder at %1$s when it is still undone</string>
+    <string name="welcome_reminder">A reminder at %1$s when your daily goals are not yet met</string>
 
     <!-- milestones -->
     <string name="milestone_week">A week</string>

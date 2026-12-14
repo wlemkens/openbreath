@@ -62,6 +62,7 @@
     <string name="settings_vibrate">Tril bij elke faseovergang</string>
     <string name="settings_flashlight">Zaklamp volgt de ademhaling</string>
     <string name="settings_end_bowl">Klankschaal aan het einde van de sessie</string>
+    <string name="settings_start_bowl">Klankschaal aan het begin van de sessie</string>
     <string name="settings_silence">Meldingen dempen</string>
     <string name="settings_needs_dnd">Vereist toegang tot Niet storen</string>
     <string name="settings_section_cue">Ademindicator</string>

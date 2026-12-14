@@ -58,7 +58,8 @@ raison : la seule raison d’y toucher est que l’une d’elles a cessé d’ê
     • La mise en sourdine des notifications pendant la séance, si vous le souhaitez, remises
       ensuite exactement comme elles étaient.
     • Un décompte après le démarrage — quatre secondes par défaut, aussi long que vous voulez —
-      pour poser le téléphone et fermer les yeux avant la première respiration.
+      pour poser le téléphone et fermer les yeux avant la première respiration. Un bol chantant
+      l’ouvre, pour régler le volume.
     • Le temps restant, un point par respiration et un compteur de respirations, chacun masquable
       pour un écran plus nu.
 
@@ -133,7 +134,8 @@ Une seule ligne, comme en anglais : la seconde ne tient pas ici et vit dans le t
     • Une lampe qui s’éclaire à l’inspiration et s’éteint à l’expiration — le souffle à suivre
       les yeux fermés.
     • Un décompte après le démarrage — quatre secondes par défaut, aussi long que vous voulez —
-      pour poser le téléphone et fermer les yeux avant la première respiration.
+      pour poser le téléphone et fermer les yeux avant la première respiration. Un bol chantant
+      l’ouvre, pour régler le volume.
     • Le temps restant, un point par respiration et un compteur de respirations, chacun masquable
       pour un écran plus nu.
 

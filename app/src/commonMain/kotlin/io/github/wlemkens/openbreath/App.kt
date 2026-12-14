@@ -211,6 +211,8 @@ fun SessionScreen(
         // only on a fresh start: resuming means the phone is already down and the eyes already
         // shut, which is the whole thing the count is for
         if (base == 0L && config.leadInMs > 0) {
+            // left to ring into the first breaths rather than cut when they begin
+            if (config.startSound) markers.playSessionEnd()
             val c0 = withFrameNanos { it }
             do {
                 leadInLeft = config.leadInMs - (withFrameNanos { it } - c0) / 1_000_000

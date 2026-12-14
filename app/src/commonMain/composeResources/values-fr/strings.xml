@@ -64,6 +64,7 @@
     <string name="settings_vibrate">Vibrer à chaque changement de phase</string>
     <string name="settings_flashlight">La lampe suit la respiration</string>
     <string name="settings_end_bowl">Bol chantant à la fin de la séance</string>
+    <string name="settings_start_bowl">Bol chantant au début de la séance</string>
     <string name="settings_silence">Couper les notifications</string>
     <string name="settings_needs_dnd">Nécessite l’accès au mode Ne pas déranger</string>
     <string name="settings_section_cue">Guide de respiration</string>

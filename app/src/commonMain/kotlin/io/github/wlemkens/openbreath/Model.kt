@@ -166,6 +166,11 @@ data class Config(
      * during it leaves nothing behind. 0 begins immediately.
      */
     val leadInMs: Int = 4000,
+    /**
+     * The session bowl, struck as the lead-in begins: says the sitting has started, and is the
+     * sound to set the volume by. Nothing to strike without a lead-in.
+     */
+    val startSound: Boolean = true,
 ) {
     val active: Preset get() = presets[activeIndex]
 
