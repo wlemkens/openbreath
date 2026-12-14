@@ -177,7 +177,7 @@
     <string name="welcome_body">Elke dag een ademhalingsmeditatie is wat we zouden aanraden. We kunnen dat als doel instellen, en een herinnering voor de avonden dat het er nog niet van gekomen is. Geen van beide is nodig, en allebei kun je later wijzigen of laten vallen.</string>
     <string name="welcome_body_goal_only">Elke dag een ademhalingsmeditatie is wat we zouden aanraden. We kunnen dat als doel instellen. Het is niet nodig, en je kunt het later wijzigen of laten vallen.</string>
     <string name="welcome_goal">Een doel van één sessie per dag</string>
-    <string name="welcome_reminder">Een herinnering om %1$s als het er nog niet van gekomen is</string>
+    <string name="welcome_reminder">Een herinnering om %1$s als je dagdoelen nog niet gehaald zijn</string>
 
     <string name="milestone_week">Een week</string>
     <string name="milestone_month">Een maand</string>

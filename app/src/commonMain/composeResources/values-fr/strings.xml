@@ -179,7 +179,7 @@
     <string name="welcome_body">Une méditation respiratoire chaque jour, voilà ce que nous conseillerions. Nous pouvons en faire un objectif, et un rappel pour les soirs où cela n’a pas encore eu lieu. Ni l’un ni l’autre n’est nécessaire, et les deux se changent ou s’abandonnent plus tard.</string>
     <string name="welcome_body_goal_only">Une méditation respiratoire chaque jour, voilà ce que nous conseillerions. Nous pouvons en faire un objectif. Ce n’est pas nécessaire, et cela se change ou s’abandonne plus tard.</string>
     <string name="welcome_goal">Un objectif d’une séance par jour</string>
-    <string name="welcome_reminder">Un rappel à %1$s si ce n’est toujours pas fait</string>
+    <string name="welcome_reminder">Un rappel à %1$s si vos objectifs du jour ne sont pas encore atteints</string>
 
     <string name="milestone_week">Une semaine</string>
     <string name="milestone_month">Un mois</string>
