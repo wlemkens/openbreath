@@ -715,8 +715,9 @@ jobs:
       # **altool's exit code is not to be trusted.** Build 141 printed "UPLOAD FAILED with 2
       # errors" and "Failed to upload package", and exited 0 — so `pipefail` and `||` both read it
       # as a success and this job went green on a submission that never arrived, which is the one
-      # failure mode worse than a red build. A real upload says "No errors uploading"; that line,
-      # and not `$?`, is what decides.
+      # failure mode worse than a red build. A real upload says "UPLOAD SUCCEEDED"; that line, and
+      # not `$?`, is what decides. Not "No errors uploading": with a warning that reads "No errors,
+      # 1 warnings, uploading", and build 187 went up while this job failed on the wording.
       - name: Upload
         run: |
           set -o pipefail
@@ -726,7 +727,10 @@ jobs:
           xcrun altool --upload-app -f "$RUNNER_TEMP/export/OpenBreath.ipa" -t ios \
             --apiKey "${{ secrets.ASC_KEY_ID }}" --apiIssuer "${{ secrets.ASC_ISSUER_ID }}" \
             2>&1 | tee /tmp/upload.log || true
-          if ! grep -q "No errors uploading" /tmp/upload.log; then
+          # Apple's warnings are deadlines (build 187: the iOS 27 SDK from April 2027)
+          grep "WARN:" /tmp/upload.log | sed 's/.*WARN: \[[^]]*\] //' | sort -u \
+            | while IFS= read -r line; do echo "::warning title=App Store upload::$line"; done || true
+          if ! grep -q "UPLOAD SUCCEEDED" /tmp/upload.log; then
             # the validation lines carry the whole answer — and an annotation is readable without
             # a token, which a job log is not
             grep -E "Validation failed \([0-9]+\)|Failed to upload" /tmp/upload.log \
