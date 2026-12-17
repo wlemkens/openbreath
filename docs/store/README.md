@@ -37,6 +37,10 @@ achievements screen is only worth photographing with a real streak behind it and
 be arranged on purpose. Run it on an emulator. The demo data is what makes the numbers on the log,
 goals, achievements and milestone shots consistent with each other.
 
+Every shot is numbered in the listing's order, `01-session-breathe-in.png` first, so uploading the
+folder sorted by name puts them in the right order on both stores. The order is `ORDER` in
+`screenshots.py` and `order` in `iosApp/StoreScreenshots`, the same list less reminders on iOS.
+
 Play takes two to eight phone screenshots. Of these ten, the four that carry the app are
 `session-breathe-in`, `log`, `achievements` and `sound-per-phase`; `firstrun` is there because it
 shows that nothing is decided for you, and `milestone` because it is the only screen that says

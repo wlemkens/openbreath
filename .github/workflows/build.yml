@@ -100,7 +100,9 @@ jobs:
           path: app/build/outputs/apk/debug/app-debug.apk
 
   ios:
-    runs-on: macos-15
+    # xcode-27 rather than macos-15, whose newest is Xcode 26: App Store Connect refuses an app
+    # built against an SDK older than iOS 27 from April 2027 (build 187 was warned)
+    runs-on: xcode-27
 
     env:
       # One monotonic number for both, from the run counter, so a push always advertises a version
@@ -134,9 +136,10 @@ jobs:
       # newest available rather than a named version, with 26 as the floor: matching Xcode_26*
       # by name would stop finding anything the day the image ships Xcode 27, and a pipeline that
       # breaks on someone else's release schedule is one that breaks while an OS update has
-      # already knocked the app off the store.
+      # already knocked the app off the store. The floor is 27 now, and for Apple's reason rather
+      # than Compose's: an upload built with the iOS 26 SDK is refused from April 2027.
       - name: Use an Xcode new enough for Compose Multiplatform
-        run: .github/select-xcode.sh 26
+        run: .github/select-xcode.sh 27
 
       # the Kotlin/Native distribution is ~1 GB and unpacks per Kotlin version, so it is worth
       # keeping between runs; the key is the Kotlin version the root build script pins
@@ -553,7 +556,7 @@ jobs:
   # than an Apple ID, so nothing here knows a password.
   app-store:
     name: Upload to App Store Connect
-    runs-on: macos-15
+    runs-on: xcode-27
     if: inputs.app_store
 
     env:
@@ -616,7 +619,7 @@ jobs:
       - uses: gradle/actions/setup-gradle@v6
 
       - name: Use an Xcode new enough for Compose Multiplatform
-        run: .github/select-xcode.sh 26
+        run: .github/select-xcode.sh 27
 
       - uses: actions/cache@v6
         with:

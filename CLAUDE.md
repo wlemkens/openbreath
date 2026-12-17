@@ -355,6 +355,12 @@ Functionality includes:
   rather than on anything here. GitHub's macos-15 image carries several Xcode 26.x but still
   defaults to 16.4, so the workflow selects one.
 
+  **Uploading needs Xcode 27 from April 2027**, which is Apple's rule rather than Compose's: App
+  Store Connect refuses an app built against an SDK older than iOS 27. macos-15 has no Xcode 27, so
+  the `ios` and `app-store` jobs run on GitHub's `xcode-27` image and `select-xcode.sh` refuses
+  anything below 27. Build 187 went up with the iOS 26.2 SDK and a warning, which is how this was
+  found. Next year it will be 28, and the warning on the upload is the thing that says so.
+
   That is what finally settles the hardware question. Xcode 26 needs macOS 15, which no Intel Mac
   before 2019 can run, so the split is not a preference: type-check locally on whatever Mac is to
   hand, link and test on CI. An Apple Silicon machine collapses the two, and nothing else does.

@@ -167,6 +167,11 @@ final class StoreScreenshots: XCTestCase {
     /// A screenshot of the whole screen, at the simulator's own pixel size. `XCUIScreen` rather
     /// than `app.screenshot()`: the app's own bounds exclude the status bar, and Apple wants the
     /// device's full resolution or it refuses the upload.
+    /// The listing's order, numbered into the file names so an upload sorted by name is already
+    /// right. Android's `ORDER` in docs/store/screenshots.py is the same list with reminders in it.
+    private let order = ["session-breathe-in", "session-idle", "log", "achievements", "goals",
+                         "milestone", "sound-per-phase", "settings-options", "firstrun"]
+
     private func shot(_ name: String) {
         // Settled first, and here rather than at one call site because it is true of all of them.
         // `waitForExistence` returns when an element enters the accessibility tree, which is
@@ -180,9 +185,12 @@ final class StoreScreenshots: XCTestCase {
         // dialog's entrance and costs five seconds across the nine pictures.
         Thread.sleep(forTimeInterval: 0.6)
         let png = XCUIScreen.main.screenshot().pngRepresentation
-        let file = shots.appendingPathComponent("\(name).png")
+        guard let index = order.firstIndex(of: name) else {
+            return XCTFail("\(name) is not in the listing order")
+        }
+        let file = shots.appendingPathComponent(String(format: "%02d-%@.png", index + 1, name))
         XCTAssertNoThrow(try png.write(to: file), "could not write \(file.path)")
-        print("wrote \(name).png (\(png.count) bytes)")
+        print("wrote \(file.lastPathComponent) (\(png.count) bytes)")
     }
 
     /// Compose exposes its semantics to iOS accessibility, so a label is findable — but as whatever

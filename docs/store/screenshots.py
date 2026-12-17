@@ -84,11 +84,18 @@ def tap(label, wait=2.0, exact=False, required=True):
 
 def swipe(y1, y2, ms=250): sh("shell", "input", "swipe", "200", str(y1), "200", str(y2), str(ms)); time.sleep(1)
 
+# The listing's order, which is not the order the app can be walked through: the stores show the
+# shots sorted by name, so the number is what puts the breathing first. iOS keeps the same order in
+# StoreScreenshots.swift, minus reminders.
+ORDER = ["session-breathe-in", "session-idle", "log", "achievements", "goals", "milestone",
+         "reminders", "sound-per-phase", "settings-options", "firstrun"]
+
 def shot(name):
     OUT.mkdir(parents=True, exist_ok=True)
     png = subprocess.run(["adb", "exec-out", "screencap", "-p"], capture_output=True).stdout
-    (OUT / f"{name}.png").write_bytes(png)
-    print(f"  {name}.png")
+    file = f"{ORDER.index(name) + 1:02}-{name}.png"
+    (OUT / file).write_bytes(png)
+    print(f"  {file}")
 
 def main():
     # The iOS set is hand-taken on a phone, and it wants the same log behind it — so the backup can

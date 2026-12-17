@@ -25,8 +25,9 @@ python3 docs/store/screenshots.py --demo-json "$demo"
 
 # Nine rather than the Android set's ten: reminders are Android's alone, so there is no screen to
 # photograph.
-expected=(firstrun milestone session-idle session-breathe-in log achievements goals
-          sound-per-phase settings-options)
+# Numbered in the listing's order, which StoreScreenshots.swift decides; this only checks it.
+expected=(01-session-breathe-in 02-session-idle 03-log 04-achievements 05-goals 06-milestone
+          07-sound-per-phase 08-settings-options 09-firstrun)
 
 # shoot <subdirectory> <accepted sizes> <device type name>...
 shoot() {
@@ -86,7 +87,7 @@ shoot() {
 # 1290x2796 is the 6.7" phones, which App Store Connect accepts in the 6.9" slot; 2048x2732 is the
 # 12.9" iPad, likewise accepted as a 13" set.
 shoot iphone "1320x2868 1290x2796" \
-    "iPhone 17 Pro Max" "iPhone 16 Pro Max" "iPhone 15 Pro Max"
+    "iPhone 18 Pro Max" "iPhone 17 Pro Max" "iPhone 16 Pro Max" "iPhone 15 Pro Max"
 shoot ipad "2064x2752 2048x2732" \
     "iPad Pro 13-inch (M5)" "iPad Pro 13-inch (M4)" "iPad Pro (12.9-inch) (6th generation)"
 

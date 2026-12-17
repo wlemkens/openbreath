@@ -195,7 +195,7 @@ print(f'  {sys.argv[2]} {sys.argv[3]} {d:.1f}s, {sys.argv[4]} audio')
 }
 
 film iphone 886x1920 \
-    "iPhone 17 Pro Max" "iPhone 16 Pro Max" "iPhone 15 Pro Max"
+    "iPhone 18 Pro Max" "iPhone 17 Pro Max" "iPhone 16 Pro Max" "iPhone 15 Pro Max"
 film ipad 1200x1600 \
     "iPad Pro 13-inch (M5)" "iPad Pro 13-inch (M4)" "iPad Pro (12.9-inch) (6th generation)"
 
