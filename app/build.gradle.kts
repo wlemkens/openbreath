@@ -247,7 +247,8 @@ compose.desktop {
         nativeDistributions {
             targetFormats(TargetFormat.Msi, TargetFormat.Dmg, TargetFormat.Deb)
             packageName = "OpenBreath"
-            packageVersion = appVersion
+            // jpackage wants exactly three parts, and the stores are happy with "1.4"
+            packageVersion = appVersion.split(".").plus(listOf("0", "0")).take(3).joinToString(".")
             description = "Heart coherence breathing"
             copyright = "Copyright (c) 2026 Wim Lemkens"
             vendor = "Wim Lemkens"
