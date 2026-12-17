@@ -165,7 +165,13 @@ side. Anything short of that, leave it alone.
 **What's New** / **Release notes** (500 max on Play, 4000 on the App Store — write to Play's
 limit and the same text serves both)
 
-**This release — 1.3.1**, reminders that know when they are done:
+**This release — 1.4**, a bowl to begin with:
+
+    A singing bowl now sounds as the Get ready count begins, so you hear the sitting start
+    and can set your volume before the first breath. It can be switched off in Settings,
+    beside the bowl at the end.
+
+**1.3.1**, live since 2026-09-26, reminders that know when they are done:
 
     Reminders clear themselves once they have done their job. When a sitting meets your
     goals, a reminder still on screen goes away, and one set to arrive only when you are
